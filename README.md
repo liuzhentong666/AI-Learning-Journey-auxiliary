@@ -25,7 +25,44 @@
 | 文件 | 内容 |
 |------|------|
 | `广播机制.md` | 广播规则（数学定义 + PyTorch 代码） |
+| `矩阵乘法.md` | 矩阵乘法定义、形状匹配规则、与广播的区别 |
+| `批量矩阵乘法.md` | bmm 与 matmul 的区别、batch 广播、3D 张量乘法 |
 
 ## 讲解风格
 
 所有笔记遵循统一风格：数学定义 → 具体例子 → 规则/步骤 → PyTorch 代码（固定值 + 运行结果） → 总结。
+
+---
+
+# Linear Algebra — Supplementary Learning Materials for AI/LLM Development
+
+This directory contains study notes on linear algebra concepts needed for AI/LLM development, with a focus on PyTorch practice.
+
+## How to Use
+
+The `.md` files in this directory contain LaTeX math formulas, which will appear as raw code in plain text editors. We recommend using VS Code for proper formula rendering:
+
+### Opening in VS Code
+
+1. Open VS Code
+2. `File → Open Folder` → select this repository directory
+3. Install extensions: `Ctrl+Shift+X` → search for **Markdown Preview Enhanced** or **Markdown All in One**
+4. Open any `.md` file and press `Ctrl+Shift+V` to open the preview panel with rendered math formulas
+
+If the extensions above are already installed, simply press `Ctrl+Shift+V`.
+
+### Alternatives
+
+- [Typora](https://typora.io/) — WYSIWYG Markdown editor with native LaTeX support
+- [Obsidian](https://obsidian.md/) — note-taking app with built-in LaTeX support
+
+## Contents
+
+| File | Content |
+|------|------|
+| `广播机制.md` | Broadcasting rules (math definition + PyTorch code) |
+| `矩阵乘法.md` | Matrix multiplication definition, shape matching rules, difference from broadcasting |
+
+## Teaching Style
+
+All notes follow a consistent structure: math definition → concrete example → rules/steps → PyTorch code (fixed values + run results) → summary.
