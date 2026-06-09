@@ -28,6 +28,7 @@
 | `矩阵乘法.md` | 矩阵乘法定义、形状匹配规则、与广播的区别 |
 | `批量矩阵乘法.md` | bmm 与 matmul 的区别、batch 广播、3D 张量乘法 |
 | `转置与维度重排.md` | transpose、permute、view、reshape、contiguous |
+| `卷积运算.md` | 离散 2D 卷积（滑动窗口点积）、stride/padding、多通道卷积 |
 
 ## 讲解风格
 
@@ -65,6 +66,7 @@ If the extensions above are already installed, simply press `Ctrl+Shift+V`.
 | `矩阵乘法.md` | Matrix multiplication definition, shape matching rules, difference from broadcasting |
 | `批量矩阵乘法.md` | bmm vs matmul, batch broadcasting, 3D tensor multiplication |
 | `转置与维度重排.md` | transpose, permute, view, reshape, contiguous |
+| `卷积运算.md` | Discrete 2D convolution (sliding window dot product), stride/padding, multi-channel convolution |
 
 ## Teaching Style
 
